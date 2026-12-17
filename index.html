@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SICIL GROND - Grondaie, coperture tetti e linea vita</title>
+<meta name="description" content="SICIL GROND di Germanà Sebastiano: installazione grondaie in rame e preverniciato, impianti linea vita, copertura tetti. Tel. 347 7289947.">
+<meta name="theme-color" content="#F4EFE7">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/fonts/KaushanScript-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/FiraSansCondensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#s1" aria-label="SICIL GROND, torna su" data-logo="small"></a>
+  <nav class="nav-links" id="navLinks"></nav>
+  <a class="nav-cta" id="navCta" href="#"><span class="dot"></span><span class="nav-cta-t">Chiama</span></a>
+</header>
+
+<main>
+  <!-- ====== SEZIONE 1 - Apertura: casa 3D ====== -->
+  <section class="s1" id="s1" data-sez="1">
+    <div class="s1-stage">
+      <canvas id="casa3d" aria-hidden="true"></canvas>
+      <div class="s1-copy" id="s1Copy"></div>
+      <figure class="s1-photo" id="s1Photo"><img alt="" decoding="async"><figcaption></figcaption></figure>
+      <button class="s1-play" id="s1Play" aria-label="Guarda l'animazione"><span class="pi"></span><span class="pt" id="s1PlayT"></span></button>
+      <div class="s1-bar">
+        <div class="s1-scroll"><span class="arrow">↓</span><span id="s1Scorri"></span></div>
+        <div class="s1-track">
+          <span class="s1-lbl" id="s1Prima"></span>
+          <div class="s1-ticks" id="s1Ticks"><span class="s1-knob" id="s1Knob"></span></div>
+          <span class="s1-lbl" id="s1Dopo"></span>
+        </div>
+        <a class="s1-call" id="s1Call" href="#"><span id="s1Chiama"></span><span class="ring">☎</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SEZIONE 2 - Frase di passaggio ====== -->
+  <section class="s2" id="s2" data-sez="2">
+    <div class="liquid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="rain" aria-hidden="true"></div>
+    <div class="s2-in">
+      <p class="s2-l1 reveal"></p>
+      <p class="s2-l2 script reveal"></p>
+      <ul class="s2-list reveal"></ul>
+    </div>
+  </section>
+
+  <!-- ====== SEZIONE 3 - Servizi ====== -->
+  <section class="s3" id="s3" data-sez="3">
+    <div class="s3-left">
+      <h2 class="h2"><span class="h2a"></span> <span class="script h2b"></span></h2>
+      <ol class="acc" id="acc"></ol>
+      <a class="btn" id="s3Cta" href="#s6"></a>
+    </div>
+    <div class="s3-right" id="s3Media"></div>
+  </section>
+
+  <!-- ====== SEZIONE 4 - Metodo ====== -->
+  <section class="s4" id="s4" data-sez="4">
+    <div class="liquid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="s4-in">
+      <h2 class="h2 light"><span class="h2a"></span> <span class="script h2b"></span></h2>
+      <div class="s4-pipe" aria-hidden="true"><span class="s4-water" id="s4Water"></span></div>
+      <ol class="s4-steps" id="s4Steps"></ol>
+    </div>
+  </section>
+
+  <!-- ====== SEZIONE 5 - Lavori ====== -->
+  <section class="s5" id="s5" data-sez="5">
+    <div class="s5-sticky">
+      <h2 class="h2"><span class="h2a"></span> <span class="script h2b"></span></h2>
+      <div class="s5-rail" id="s5Rail"></div>
+      <div class="s5-progress"><span id="s5Bar"></span></div>
+    </div>
+  </section>
+
+  <!-- ====== SEZIONE 6 - Contatti ====== -->
+  <section class="s6" id="s6" data-sez="6">
+    <div class="liquid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="s6-in">
+      <div class="s6-text">
+        <div class="s6-logo" data-logo="big"></div>
+        <h2 class="h2 light"><span class="h2a"></span> <span class="script h2b"></span></h2>
+        <p class="s6-p" id="s6Testo"></p>
+        <a class="s6-phone" id="s6Phone" href="#"></a>
+        <div class="s6-social" id="s6Social"></div>
+      </div>
+      <figure class="s6-van reveal"><img alt="Il furgone SICIL GROND" loading="lazy" decoding="async"><figcaption></figcaption></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <span id="footName"></span>
+    <nav><a href="privacy.html" id="footPrivacy"></a><a href="privacy.html#cookie" id="footCookie"></a><a href="termini.html" id="footTermini"></a></nav>
+  </div>
+  <a class="vanta-sign" href="https://www.instagram.com/vantastudio_ggio/" target="_blank" rel="noopener">
+    <span id="footFirma"></span>
+    <svg class="vanta-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 43 L32 20 L43 43" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <b>VANTA</b>
+  </a>
+</footer>
+
+<div class="modal" id="prev" role="dialog" aria-modal="true" aria-labelledby="prevTitle" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card">
+    <button class="modal-x" data-close aria-label="Chiudi">×</button>
+    <h3 class="h2" id="prevTitle"><span class="h2a"></span> <span class="script h2b"></span></h3>
+    <p class="modal-p" id="prevTesto"></p>
+    <a class="modal-num" id="prevNum" href="#"></a>
+    <div class="modal-btns">
+      <a class="mb mb-call" id="prevCall" href="#"><span>☎</span><b></b></a>
+      <a class="mb mb-wa" id="prevWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><b></b></a>
+    </div>
+    <p class="modal-nota"><span id="prevNota"></span> <a href="privacy.html">Privacy</a></p>
+  </div>
+</div>
+<div class="avviso" id="avviso" hidden><p><span id="avvisoT"></span> <a href="privacy.html#cookie" id="avvisoL"></a></p><button id="avvisoOk"></button></div>
+
+<script src="config.js"></script>
+<script src="js/main.js"></script>
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.min.js" } }</script>
+<script type="module" src="js/casa3d.js"></script>
+</body>
+</html>
